@@ -1,6 +1,6 @@
-There's some default parameters for GLSL shader:
-
 ## Vertex shader
+
+### Default parameters
 
 ```glsl
 uniform mat4 uWorldTransform;
@@ -12,6 +12,18 @@ layout(location=2) in vec2 inTexCoord;
 ```
 
 ## Fragment shader
+
+### Lighting limitations
+
+Light type | Number Supported
+-|-
+Directional | 1
+Point | 4
+Spot | 4
+
+Note that the maximum number of point lights and spotlights is a shader limit, and there is no limit to the number that can be placed in a scene. The renderer determines which light data to be passed to the shader.
+
+### Default parameters
 
 ```glsl
 #define MAX_LIGHTS 4
