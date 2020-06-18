@@ -11,6 +11,7 @@ Each element has the following format:
 
 * Extension: .omesh
 * Format: JSON
+* Vertex normal must not be zero vector
 
 ```json
 {
