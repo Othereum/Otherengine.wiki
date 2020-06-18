@@ -45,6 +45,6 @@ uniform vec3 uSkyLight;
 uniform DirLight uDirLight;
 uniform PointLight uPointLights[MAX_LIGHTS];
 uniform SpotLight uSpotLights[MAX_LIGHTS];
-uniform int uNumPointLights;
-uniform int uNumSpotLights;
+uniform int uNumPointLights; // never exeed MAX_LIGHTS
+uniform int uNumSpotLights; // never exeed MAX_LIGHTS
 ```
