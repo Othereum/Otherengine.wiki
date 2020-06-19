@@ -34,7 +34,7 @@ struct SpotLight
     vec3 color;
     vec3 pos;
     vec3 dir; // normalized
-    float angle; // in radians
+    float angleCos;
     float radius;
 };
 
