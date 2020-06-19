@@ -34,8 +34,9 @@ struct SpotLight
     vec3 color;
     vec3 pos;
     vec3 dir; // normalized
-    float angleCos;
     float radius;
+    float inner; // inner cone angle cosine
+    float outer; // outer cone angle cosine
 };
 
 uniform sampler2D uTexture;
