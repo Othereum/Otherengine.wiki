@@ -75,5 +75,5 @@ Each element has the following format:
 ## Texture
 
 * Extension: .png, .jpg, ... (Supports most image formats)
-* Channels: Only RGB(3) nad RGBA(4) are supported yet.
+* Channels: Only RGB(3) and RGBA(4) are supported yet.
 * Max size: 65535 x 65535
