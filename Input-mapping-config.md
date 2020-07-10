@@ -42,7 +42,7 @@ And you can bind like this:
 auto& input = AddComponent<InputComponent>();
 input.BindAxis(u8"MoveForward", [this](Float f) { MoveForward(f); });
 input.BindAxis(u8"LookUp", [this](Float f) { LookUp(f); });
-input.BindAction(u8"Flash", InputEvent::kPress, [this]()
+input.BindAction(u8"Flash", /*pressed=*/true, [this]()
 {
     light_.IsActive() ? light_.Deactivate() : light_.Activate();
 });
