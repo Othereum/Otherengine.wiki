@@ -7,7 +7,7 @@ Config/Input.json
             {
                 "Code": "F",
                 "Type": "Keycode", // Keycode, MouseBtn, CtrlBtn, MouseAxis, CtrlAxis
-                "Mods": ["Shift"] // Optional. Keys to shoud be pressed together. Shift, Ctrl, Alt
+                "Mods": ["Shift"] // Optional. Keys to should be pressed together. Shift, Ctrl, Alt
             }
         ]
     },
