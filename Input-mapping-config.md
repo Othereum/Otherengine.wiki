@@ -5,30 +5,26 @@ Config/Input.json
     "ActionMap": { // For key presses and releases
         "Flash": [ // Action name
             {
-                "Code": "F",
-                "Type": "Keycode", // Keycode, MouseBtn, CtrlBtn, MouseAxis, CtrlAxis
-                "Mods": ["Shift"] // Optional. Keys to should be pressed together. Shift, Ctrl, Alt
+                "Code": "Keycode.F", // "Code": "<type>.<code>"
+                "Mods": ["Shift"] // Optional. Keys to should be pressed together.
             }
         ]
     },
     "AxisMap": { // For inputs that have a continuous range
         "LookUp": [
             {
-                "Code": "Y",
-                "Scale": 1.0,
-                "Type": "MouseAxis"
+                "Code": "MouseAxis.Y",
+                "Scale": 1.0
             }
         ],
         "MoveForward": [
             {
-                "Code": "W",
-                "Scale": 1.0,
-                "Type": "Keycode"
+                "Code": "Keycode.W",
+                "Scale": 1.0
             },
             { // Can have multiple input codes
-                "Code": "S",
-                "Scale": -1.0,
-                "Type": "Keycode"
+                "Code": "Keycode.S",
+                "Scale": -1.0
             }
         ]
         // ...
