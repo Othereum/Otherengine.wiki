@@ -28,6 +28,13 @@ Config/Input.json
             }
         ]
         // ...
+    },
+    "AxisConfig": {
+        "CtrlAxis.leftx": {
+            "DeadZone": 0.25,
+            "Sensitivity": 1.0
+        },
+        // ...
     }
 }
 ```
