@@ -13,17 +13,17 @@ Each element has the following format:
 * Format: JSON
 * Vertex normal must not be zero vector
 
-```json
+```jsonc
 {
     "material": "path_to_material",
     "vertices": [
-        [vx, vy, vz, nx, ny, nz, u, v],
+        // [vx, vy, vz, nx, ny, nz, u, v],
         [-0.5, -0.5, -0.5, 0, 0, -1, 0, 0],
-        ...
+        // ...
     ],
     "indices": [
         [2,1,0],
-        ...
+        // ...
     ]
 }
 ```
@@ -38,12 +38,12 @@ Each element has the following format:
 * All rows of `mat` must be the same length
 * All elements of `mat` are considered float.
 
-```json
+```jsonc
 {
     "shader": "path_to_shader_without_extension",
     "texture": "path_to_texture",
     "uniforms": {
-        "variable_name": value,
+        "variable_name": /*value*/,
         "bool": false,
         "int": 0,
         "float": 0.0,
@@ -60,7 +60,7 @@ Each element has the following format:
             [0, 0, 0, 0],
             [0, 0, 0, 0]
         ],
-        ...
+        // ...
     }
 }
 ```
